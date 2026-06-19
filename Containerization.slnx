@@ -1,4 +1,5 @@
 <Solution>
+  <Project Path="DomainModel/DomainModel.csproj" Id="0d11a1e7-8f13-4c47-bca4-8872ba64764f" />
   <Project Path="Launch/Launch.csproj" />
   <Project Path="Store.Api/Store.Api.csproj" />
   <Project Path="Users.Api/Users.Api.csproj" />
