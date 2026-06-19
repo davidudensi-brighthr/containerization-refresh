@@ -1,14 +1,13 @@
 using DomainModel;
 using Microsoft.EntityFrameworkCore;
-using Store.Api.Data;
 
 namespace Store.Api.Services
 {
     public class BookService : IBookService
     {
-        private readonly StoreDbContext _context;
+        private readonly ReadingClubContext _context;
 
-        public BookService(StoreDbContext context)
+        public BookService(ReadingClubContext context)
         {
             _context = context;
         }
