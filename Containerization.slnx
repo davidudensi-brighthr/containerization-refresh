@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Launch/Launch.csproj" />
+  <Project Path="Store.Api/Store.Api.csproj" />
+  <Project Path="Users.Api/Users.Api.csproj" />
+</Solution>

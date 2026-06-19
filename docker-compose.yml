@@ -1,0 +1,19 @@
+version: '3.8'
+
+services:
+  launch:
+    build:
+      context: .
+      dockerfile: Launch/Dockerfile
+    ports:
+      - "5000:8080"
+      - "5001:8081"
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
